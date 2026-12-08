@@ -1,5 +1,8 @@
 # Astraeum Skyriders (mpg-joust-remake)
 
+**▶ Play now: https://anh-nguyen-09.github.io/mpg-joust-remake/**
+(needs a keyboard; two players share one keyboard)
+
 A small 2-player flying-lance arena game: zodiac riders on dragons clash above
 the Astraeum tower, and **the rider whose lance is higher wins the clash**.
 It is inspired by classic flying-joust arcade games, with original rules,
